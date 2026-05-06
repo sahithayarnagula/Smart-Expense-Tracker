@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://smart-expense-tracker-41e7.onrender.com/api',
+  baseURL: 'http://localhost:8000/api',
 });
 
 API.interceptors.request.use((config) => {
